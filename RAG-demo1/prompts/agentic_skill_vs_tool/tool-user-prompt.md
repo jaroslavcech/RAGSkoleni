@@ -1,0 +1,1 @@
+Kolik celkem stojí 3× produkt '{product_name}'?

@@ -1,0 +1,16 @@
+[project]
+name = "openai-embedding-demo"
+version = "0.1.0"
+description = "Nazorna vyukova ukazka OpenAI embeddingu a Agents SDK"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "openai",
+    "openai-agents",
+    "python-dotenv",
+    "rich",
+]
+
+[dependency-groups]
+dev = []
+
